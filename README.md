@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/keydi-painel.svg" alt="Desenho animado: a Keydi, meio youkai e meio androide, ao lado de um painel de supervisão" width="100%">
+</p>
+
+<p align="center">
+  <a href="#jogo">🏮 Acenda as lanternas com a Keydi</a> · <a href="#incidente">🚨 Resolva um incidente na subestação</a>
+</p>
+
 # Olá, eu sou Higor 👋
 
 Estudante de **Engenharia de Computação** na UFG (Escola de Engenharia Elétrica, Mecânica e de Computação).
@@ -94,6 +102,106 @@ Estudante de **Engenharia de Computação** na UFG (Escola de Engenharia Elétri
 - 🎧 **Música** — trilha sonora constante; [meu perfil no Spotify](https://open.spotify.com/user/22j7rl2w5j354mlcye23drgiq).
 - 🏃 **Corrida & caminhada** — correndo atrás (literalmente) de um 5 km cada vez mais rápido.
 - 🌍 **Novos lugares** — não só viajar, mas viver a experiência: outros ares, outras pessoas, outras rotinas.
+
+<a name="jogo"></a>
+## 🏮 Keydi e as lanternas
+
+A **Keydi** é metade youkai, metade androide. Em cada fase ela precisa acender as 3 lanternas 🏮 da subestação para abrir o portal ⛩️, sem encostar nos transformadores ⚡. Cada botão abre uma issue já preenchida: é só enviar e uma GitHub Action faz a jogada e atualiza este README. O caminho é coletivo, então você continua de onde a última pessoa parou. Uma vez por fase, alguém pode gastar o poder youkai 🦊 para atravessar uma parede. Use com sabedoria.
+
+<!-- KEYDI-GAME:START -->
+<p align="center"><b>Fase 1</b> · lanternas 🏮🏮🏮 · passos nesta fase: 0 · melhor rota possível: 13 · passos de toda a comunidade: 0</p>
+
+<p align="center">
+⚡⬜🧱⬜🧱🧱⬜🏮⬜⬜<br>
+🦊⬜⬜🏮⬜⬜⬜⬜🧱⛩️<br>
+⬜🏮🧱⬜⬜🧱⬜⬜⬜🧱<br>
+⬜⬜⬜⬜⚡⬜⬜⬜⬜⬜<br>
+⚡🧱⬜⬜⬜🧱⬜⬜🧱⬜<br>
+🧱⬜⬜⬜🧱⚡⬜⬜🧱⬜<br>
+⬜⬜⬜⬜⬜⬜🧱⬜⬜⬜
+</p>
+
+<table align="center">
+<tr><td></td><td align="center"><a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Cmover%7Cnorte%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20mover%20para%20norte%2C%20fase%201.">⬆️ norte</a></td><td></td></tr>
+<tr><td align="center"><a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Cmover%7Coeste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20mover%20para%20oeste%2C%20fase%201.">⬅️ oeste</a></td><td align="center">🦊</td><td align="center"><a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Cmover%7Cleste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20mover%20para%20leste%2C%20fase%201.">➡️ leste</a></td></tr>
+<tr><td></td><td align="center"><a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Cmover%7Csul%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20mover%20para%20sul%2C%20fase%201.">⬇️ sul</a></td><td></td></tr>
+</table>
+
+<p align="center">🦊 Poder youkai (1 por fase): atravessar a parede ao lado em <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Cnorte%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20norte%2C%20fase%201.">⬆️ norte</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Csul%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20sul%2C%20fase%201.">⬇️ sul</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Cleste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20leste%2C%20fase%201.">➡️ leste</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Coeste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20oeste%2C%20fase%201.">⬅️ oeste</a></p>
+
+<sub>🦊 Keydi · 🏮 lanterna apagada · 🔥 lanterna acesa · ⛩️ portal (abre com as 3 lanternas) · 🧱 parede · ⚡ transformador (nunca encostar) · 🟨 caminho desta fase</sub>
+<!-- KEYDI-GAME:END -->
+
+<sub>Precisa de conta no GitHub. O código do jogo está em <a href="game/keydi.py">game/keydi.py</a>.</sub>
+
+<a name="incidente"></a>
+## 🚨 Incidente na subestação
+
+<sub>Uma história curta de escolhas, inspirada nos meus estudos de cibersegurança OT. É ficção: nenhum dado real.</sub>
+
+**03h12.** A Keydi te acorda com o visor piscando: o historiador mostra o disjuntor 52-1 abrindo e fechando sozinho, mas a IHM diz que está tudo normal. Você está de plantão. O que faz?
+
+<details>
+<summary>🅰️ Desligo o switch da rede OT inteira, agora.</summary>
+
+<br>
+
+O disjuntor para, mas junto caem a supervisão e a comunicação das proteções das outras linhas. Em OT, disponibilidade e segurança das pessoas vêm antes de tudo: isolar sem plano pode causar um problema maior que o próprio ataque.
+
+**Final 1 de 4: apagão por precaução.** Volte e tente outro caminho.
+
+</details>
+
+<details>
+<summary>🅱️ Olho o tráfego no espelhamento (SPAN) da rede de controle.</summary>
+
+<br>
+
+Você encontra pacotes **Modbus/TCP na porta 502** com a função **05 (Write Single Coil)** saindo da estação de engenharia, às 3h da manhã, sem ninguém logado. O Modbus/TCP clássico não autentica quem manda o comando: chegou na porta, vale.
+
+<details>
+<summary>🅱️1 Bloqueio essa origem no firewall entre a zona de engenharia e a zona de controle.</summary>
+
+<br>
+
+É o conduíte entre zonas da IEC 62443 fazendo o seu papel. O disjuntor estabiliza e a supervisão continua no ar. Agora falta a estação de engenharia.
+
+<details>
+<summary>🧹 Formato a estação na hora para não arriscar.</summary>
+
+<br>
+
+A máquina volta limpa, mas a evidência foi junto: ninguém vai saber como o atacante entrou, e a mesma porta continua aberta.
+
+**Final 2 de 4: limpo, mas às cegas.**
+
+</details>
+
+<details>
+<summary>🔎 Isolo a estação, coleto imagem de disco e logs e só depois reconstruo.</summary>
+
+<br>
+
+A análise mostra o caminho de entrada e as regras do firewall ganham uma lista de permissões por função Modbus. O relatório sai antes do café.
+
+**🏆 Final 3 de 4: plantão salvo.**
+
+</details>
+
+</details>
+
+<details>
+<summary>🅱️2 Mando comandos Modbus de volta para "brigar" com o atacante.</summary>
+
+<br>
+
+Como o protocolo não sabe quem é quem, você só soma mais escritas no mesmo equipamento. O disjuntor passa a obedecer a dois mestres.
+
+**Final 4 de 4: guerra de bobinas.** Volte e tente outro caminho.
+
+</details>
+
+</details>
 
 ## 📫 Contato
 
