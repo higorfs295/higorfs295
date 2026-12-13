@@ -109,12 +109,12 @@ Estudante de **Engenharia de Computação** na UFG (Escola de Engenharia Elétri
 A **Keydi** é metade youkai, metade androide. Em cada fase ela precisa acender as 3 lanternas 🏮 da subestação para abrir o portal ⛩️, sem encostar nos transformadores ⚡. Cada botão abre uma issue já preenchida: é só enviar e uma GitHub Action faz a jogada e atualiza este README. O caminho é coletivo, então você continua de onde a última pessoa parou. Uma vez por fase, alguém pode gastar o poder youkai 🦊 para atravessar uma parede. Use com sabedoria.
 
 <!-- KEYDI-GAME:START -->
-<p align="center"><b>Fase 1</b> · lanternas 🏮🏮🏮 · passos nesta fase: 1 · melhor rota possível: 13 · passos de toda a comunidade: 1</p>
+<p align="center"><b>Fase 1</b> · lanternas 🔥🏮🏮 · passos nesta fase: 2 · melhor rota possível: 13 · passos de toda a comunidade: 2</p>
 
 <p align="center">
 ⚡⬜🧱⬜🧱🧱⬜🏮⬜⬜<br>
 🟨⬜⬜🏮⬜⬜⬜⬜🧱⛩️<br>
-🦊🏮🧱⬜⬜🧱⬜⬜⬜🧱<br>
+🟨🦊🧱⬜⬜🧱⬜⬜⬜🧱<br>
 ⬜⬜⬜⬜⚡⬜⬜⬜⬜⬜<br>
 ⚡🧱⬜⬜⬜🧱⬜⬜🧱⬜<br>
 🧱⬜⬜⬜🧱⚡⬜⬜🧱⬜<br>
@@ -133,11 +133,12 @@ A **Keydi** é metade youkai, metade androide. Em cada fase ela precisa acender 
 
 **Últimas jogadas**
 
+- ➡️ andou para leste — @higorfs295
 - ⬇️ andou para sul — @higorfs295
 
 | Quem mais jogou | Passos | Lanternas acesas |
 |---|---|---|
-| @higorfs295 | 1 | 0 |
+| @higorfs295 | 2 | 1 |
 <!-- KEYDI-GAME:END -->
 
 <sub>Precisa de conta no GitHub. O código do jogo está em <a href="game/keydi.py">game/keydi.py</a>.</sub>
