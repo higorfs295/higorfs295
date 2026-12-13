@@ -109,12 +109,12 @@ Estudante de **Engenharia de Computação** na UFG (Escola de Engenharia Elétri
 A **Keydi** é metade youkai, metade androide. Em cada fase ela precisa acender as 3 lanternas 🏮 da subestação para abrir o portal ⛩️, sem encostar nos transformadores ⚡. Cada botão abre uma issue já preenchida: é só enviar e uma GitHub Action faz a jogada e atualiza este README. O caminho é coletivo, então você continua de onde a última pessoa parou. Uma vez por fase, alguém pode gastar o poder youkai 🦊 para atravessar uma parede. Use com sabedoria.
 
 <!-- KEYDI-GAME:START -->
-<p align="center"><b>Fase 1</b> · lanternas 🏮🏮🏮 · passos nesta fase: 0 · melhor rota possível: 13 · passos de toda a comunidade: 0</p>
+<p align="center"><b>Fase 1</b> · lanternas 🏮🏮🏮 · passos nesta fase: 1 · melhor rota possível: 13 · passos de toda a comunidade: 1</p>
 
 <p align="center">
 ⚡⬜🧱⬜🧱🧱⬜🏮⬜⬜<br>
-🦊⬜⬜🏮⬜⬜⬜⬜🧱⛩️<br>
-⬜🏮🧱⬜⬜🧱⬜⬜⬜🧱<br>
+🟨⬜⬜🏮⬜⬜⬜⬜🧱⛩️<br>
+🦊🏮🧱⬜⬜🧱⬜⬜⬜🧱<br>
 ⬜⬜⬜⬜⚡⬜⬜⬜⬜⬜<br>
 ⚡🧱⬜⬜⬜🧱⬜⬜🧱⬜<br>
 🧱⬜⬜⬜🧱⚡⬜⬜🧱⬜<br>
@@ -130,6 +130,14 @@ A **Keydi** é metade youkai, metade androide. Em cada fase ela precisa acender 
 <p align="center">🦊 Poder youkai (1 por fase): atravessar a parede ao lado em <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Cnorte%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20norte%2C%20fase%201.">⬆️ norte</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Csul%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20sul%2C%20fase%201.">⬇️ sul</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Cleste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20leste%2C%20fase%201.">➡️ leste</a> · <a href="https://github.com/higorfs295/higorfs295/issues/new?title=keydi%7Catravessar%7Coeste%7C1&body=S%C3%B3%20clique%20em%20%2A%2ASubmit%20new%20issue%2A%2A%20%28ou%20%2A%2ACreate%2A%2A%29.%20N%C3%A3o%20precisa%20escrever%20nada%3A%20uma%20GitHub%20Action%20faz%20a%20jogada%2C%20atualiza%20o%20README%20e%20fecha%20esta%20issue.%0A%0AJogada%3A%20atravessar%20para%20oeste%2C%20fase%201.">⬅️ oeste</a></p>
 
 <sub>🦊 Keydi · 🏮 lanterna apagada · 🔥 lanterna acesa · ⛩️ portal (abre com as 3 lanternas) · 🧱 parede · ⚡ transformador (nunca encostar) · 🟨 caminho desta fase</sub>
+
+**Últimas jogadas**
+
+- ⬇️ andou para sul — @higorfs295
+
+| Quem mais jogou | Passos | Lanternas acesas |
+|---|---|---|
+| @higorfs295 | 1 | 0 |
 <!-- KEYDI-GAME:END -->
 
 <sub>Precisa de conta no GitHub. O código do jogo está em <a href="game/keydi.py">game/keydi.py</a>.</sub>
